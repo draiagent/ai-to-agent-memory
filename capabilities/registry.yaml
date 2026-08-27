@@ -1,0 +1,11 @@
+schema_version: "1.0.0"
+updated_at: "2026-08-27"
+brand: "AI Coach 益力康陳董 | 2026 AI to Agent"
+purpose: "按企業任務登錄能力、實作、版本與驗收證據"
+status: "initialized_empty"
+capabilities: []
+notes:
+  - "空登錄表示本次未匯入並驗證任何可執行能力。"
+  - "既有專案、流程案例與模板不可直接標記 validated。"
+  - "實作形式可為 Skill、Playbook、Agent、Workflow；介接可用 MCP、API、Plugin 或 Extension。"
+  - "GitHub 為來源或版本載體，不等於能力分類。"
