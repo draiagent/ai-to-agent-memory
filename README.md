@@ -2,6 +2,11 @@
 
 **AI Coach 益力康陳董 | 2026 AI to Agent**
 
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](MEMORY.md)
+[![Status](https://img.shields.io/badge/status-%E9%95%B7%E6%9C%9F%E8%A8%98%E6%86%B6%E6%96%87%E4%BB%B6-brightgreen.svg)](memory/handoffs/latest.md)
+[![Lang](https://img.shields.io/badge/lang-%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-orange.svg)](#)
+
 版本：1.0.0｜日期：2026-08-27
 
 從 [MEMORY.md](MEMORY.md) 開始，再讀 [最新交接](memory/handoffs/latest.md)。
@@ -42,3 +47,11 @@
 2026-08-27 以 public 發布至 <https://github.com/draiagent/ai-to-agent-memory>。
 
 發布前確認：個人品牌與專案資訊沿用既有公開 repo 範圍；L0 原話節錄為使用者本人訊息；套件內無金鑰、憑證或第三方機密。日後若新增第三方資料或授權素材，仍須逐次審查後才提交。
+
+## 授權
+
+© 2026 益力康陳董（AI Coach 益力康陳董 | 2026 AI to Agent）。
+
+本文件包採 [Creative Commons Attribution-NonCommercial 4.0 International（CC BY-NC 4.0）](LICENSE) 授權：可自由分享與改作，須標示來源，且**不得用於商業用途**。完整條款見 [LICENSE](LICENSE)，摘要見 <https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant>。
+
+`archive/raw/` 的原話節錄為使用者本人訊息，一併適用上述授權。此授權涵蓋文件內容，不授予品牌名稱、Logo 或本人肖像等識別性資產的使用權。
