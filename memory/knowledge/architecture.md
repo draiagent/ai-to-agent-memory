@@ -1,6 +1,6 @@
 # M4｜Knowledge Memory
 
-更新：2026-08-27｜範圍：本方法論內的穩定架構與定義
+更新：2026-08-29｜範圍：本方法論內的穩定架構與定義
 
 ## 兩條主軸
 
@@ -35,5 +35,32 @@
 | Plugin／Extension | 能力整合或交付形式 |
 | GitHub | 程式、文件、版本與來源的其中一種載體 |
 | Capability Registry | 按企業任務登錄能力、實作、版本與證據 |
+
+## 執行閉環與工具綁定
+
+元件在執行時串成一個閉環。Orchestrator 依任務把工作分派給專業 Agent，每支 Agent
+綁定當代最好的工具；Verify 對 VAC 規格驗收，Reuse 把成功能力寫回企業 Know-how。
+
+```
+企業 KNOW-HOW
+      ↓
+    VAD  ── 讓需求被看見 / 讓資料被看懂 / 讓流程被理解
+      ↓
+    VAC  ── 能力規格・執行方法・工具規則・驗收標準
+      ↓
+ ORCHESTRATOR
+      ├── UI Agent      → Figma
+      ├── Data Agent    → Flint Chart
+      └── Process Agent → Mermaid
+      ↓
+   VERIFY  ── 結果是否符合規格？
+      ↓
+   REUSE   ── 成功能力持續重用
+      ↓
+  KNOW-HOW ↑（回饋，循環）
+```
+
+工具（Figma／Flint／Mermaid …）是可替換的實作，不是方法論的一部分；換工具、換
+模型、換 Agent 都不動這個閉環。分層視角與核心主張見 [MEMORY.md](../../MEMORY.md) 第 1–2 節。
 
 來源：[MEMORY.md](../../MEMORY.md)、[決策](../decisions/2026-08-27-memory-constitution.md)。
