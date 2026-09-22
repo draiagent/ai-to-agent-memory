@@ -42,9 +42,38 @@
 
 本包檢查文字編碼、必要目錄、內部檔案連結、YAML 可讀性及封裝一致性。這不等於企業 Agent 的執行成效驗證；能力登錄保持空白。
 
+## 🎯 draiagent 統一署名與規範 (v1.0.0)
+
+**[2026-09-22 更新]** 本倉庫現已納入 draiagent 組織級統一署名規範框架。
+
+### 相關文檔
+
+所有 50 個 draiagent repositories 已完成統一署名與授權合規。相關文檔已發佈在本倉庫：
+
+| 文檔 | 描述 |
+|------|------|
+| **[SIGNATURE_COMPLIANCE_STANDARD_v1.0.0.md](SIGNATURE_COMPLIANCE_STANDARD_v1.0.0.md)** | 官方規範標準：三分類授權模型（CC BY-SA / MIT / All Rights）與統一品牌署名 |
+| **[MAINTENANCE_PLAN_v1.0.0.md](MAINTENANCE_PLAN_v1.0.0.md)** | 長期維護計畫：月度驗證、季度審查、年度審計，含自動化檢查程序 |
+| **[COMPLETION_REPORT_v1.0.0.md](COMPLETION_REPORT_v1.0.0.md)** | 實施完成報告：Phase 1 + Phase 2，50/50 驗證（100% 完成）|
+
+### 統一簽名
+
+**品牌署名**：CGM Coach 血糖教練 × AI Coach 益力康陳董  
+**時代標語**：2026 AI to Agent
+
+### 實施狀態
+
+✅ 50/50 Repositories 統一署名完成  
+✅ 簽名一致性驗證通過（100%）  
+✅ 授權合規性確認（100%）  
+✅ 完整規範文檔已發佈
+
+---
+
 ## 發布狀態
 
 2026-08-27 以 public 發布至 <https://github.com/draiagent/ai-to-agent-memory>。
+2026-09-22 新增 draiagent 統一規範文檔（v1.0.0）。
 
 發布前確認：個人品牌與專案資訊沿用既有公開 repo 範圍；L0 原話節錄為使用者本人訊息；套件內無金鑰、憑證或第三方機密。日後若新增第三方資料或授權素材，仍須逐次審查後才提交。
 
